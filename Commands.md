@@ -1,4 +1,4 @@
-bot name, aims to provide an extensive range of commands, allowing for the complete management and control of any guild. The commands also allow for an easy interaction between configs _**(link to configs page)**_, letting the bot adapt to your guild, _and_ your users.
+_**bot name**_, aims to provide an extensive range of commands, allowing for the complete management and control of any guild. The commands also allow for an easy interaction between configs _**(link to configs page)**_, letting the bot adapt to your guild, _and_ your users.
 
 > * **Arguments encased with _`<>`_ show required parameters.**
 
@@ -13,7 +13,9 @@ bot name, aims to provide an extensive range of commands, allowing for the compl
 > * **Durations are specified in a set format (`Months:Weeks:Days:Hours:Minutes:Seconds`), I.E., 2w3d represents two weeks and 3 days.**
 
 ## Contents
-[Utility commands](#utility-commands)
+* [Utility commands](#utility-commands)
+* [Administrator commands](#administrator-commands)
+
 
 ### Utility commands ([top](#index))
 Command|Permission|Description
@@ -27,5 +29,6 @@ help view [UID]|bot.help.view.user|View the available commands to another user. 
 Command|Permission|Description
 ---|---|---
 ban \<u:UID\>|admin.ban.perm|Bans the specified user indefinitely (permanently) 
-ban \<u:UID\> [r:reason]|admin.ban.reason|Ban's the specified user with a reason
-ban \<u:UID\> [d:duration]|admin.ban.duration|Ban's the specified user for a duration. 
+ban \<u:UID\> [r:reason]|admin.ban.param.reason|Ban's the specified user with a reason
+ban \<u:UID\> [d:duration]|admin.ban.param.duration|Ban's the specified user for a duration. 
+ban \<u:UID\> [r:reason] [d:duration]|admin.ban.info.*|Ban's the specified user with a reason, for a duration

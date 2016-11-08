@@ -19,6 +19,7 @@ The Wiki is updated, normally, in accordance with the bot. If you notice any doc
 # Documentation
 * [Commands](./Commands)
 * [Configs](./Configs)
+* [Enforcements](./Enforcements)
 * [FAQ](./FAQ)
 * [Features](./Features)
 * [Installation](./Installation)

@@ -1,16 +1,16 @@
 SaltBot aims to provide an extensive range of commands, allowing for the complete management and control of any guild or user. The commands also allow for an easy interaction between configs _**(link to configs page)**_, letting the bot adapt to your guild, _and_ your users.
 
-> * **Arguments encased with _`<>`_ show required parameters.**
+> * Arguments encased with _`<>`_ show required parameters.
 
-> * **Arguments encased with _`[]`_ show optional parameters.**
+> * Arguments encased with _`[]`_ show optional parameters.
 
-> * **Arguments may be listed with internal text. This text is the _type_ of data that needs to be supplied.**
+> * Arguments may be listed with internal text. This text is the _type_ of data that needs to be supplied.
 
-> * **`UID` stands for User-ID, and represents a username, or an ID**
+> * `UID` stands for User-ID, and represents a username, or an ID
 
-> * **Usernames can be partial. If the user isn't allowed to specify multiple users, the first-found username containing the parameter will be used, otherwise, all users matching the parameter will be used**
+> * Usernames can be partial. If the user isn't allowed to specify multiple users, the first-found username containing the parameter will be used, otherwise, all users matching the parameter will be used
 
-> * **Durations are specified in a set format (`Months:Weeks:Days:Hours:Minutes:Seconds`), I.E., 2w3d represents two weeks and 3 days.**
+> * Durations are specified in a set format (`Months:Weeks:Days:Hours:Minutes:Seconds`), I.E., 2w3d represents two weeks and 3 days.
 
 ## Contents
 * [Utility commands](#utility-commands)

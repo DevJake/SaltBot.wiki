@@ -12,11 +12,15 @@ SaltBot aims to provide an extensive range of commands, allowing for the complet
 
 > * Durations are specified in a set format (`Months:Weeks:Days:Hours:Minutes:Seconds`), I.E., 2w3d represents two weeks and 3 days.
 
-## Contents
+# Contents
 * [Utility commands](#utility-commands-top)
 * [Administrator commands](#administrator-commands-top)
+* [Multi-action commands](#multi-action-commands-top)
 
+## The components of a command 
+Command-prefix, command, arguments
 
+## Commands and Permissions
 ### Utility commands ([top](#))
 Command|Permission|Description
 ---|---|---
@@ -32,3 +36,7 @@ ban \<u:UID\>|admin.ban.perm|Bans the specified user indefinitely (permanently)
 ban \<u:UID\> [r:reason]|admin.ban.param.reason|Ban's the specified user with a reason
 ban \<u:UID\> [d:duration]|admin.ban.param.duration|Ban's the specified user for a duration. 
 ban \<u:UID\> [r:reason] [d:duration]|admin.ban.info.*|Ban's the specified user with a reason, for a duration
+
+## In-depth command parameters
+### Multi-action commands ([top](#))
+### Cross-guild commands ([top](#))

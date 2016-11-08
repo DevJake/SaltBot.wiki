@@ -22,21 +22,65 @@ Command-prefix, command, arguments
 
 ## Commands and Permissions
 ### Utility commands ([top](#))
-Command|Permission|Description
----|---|---
-help|bot.help|Display generic bot information and the command `help view`
-help view|bot.help.view|Display a list of commands available to the user
-help view [all]|bot.help.view.all|Display a list of all commands to the user
-help view [UID]|bot.help.view.user|View the available commands to another user. Useful for debugging
+<table>
+  <tr>
+    <th>Command</th>
+    <th>Permission</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td>help</td>
+    <td>bot.help</td>
+    <td>Display generic bot information and the command <code>help view</code></td>
+  </tr>
+  <tr>
+    <td>help &lt;view&gt;</td>
+    <td>bot.help.view</td>
+    <td>Display a list of commands available to the user</td>
+  </tr>
+  <tr>
+    <td>help view [all]</td>
+    <td>bot.help.view.all</td>
+    <td>Display a list of all commands to the user</td>
+  </tr>
+  <tr>
+    <td>help view [UID]</td>
+    <td>bot.help.view.user</td>
+    <td>View the available commands to another user. Useful for debugging</td>
+  </tr>
+</table>
+
 
 ### Administrator commands ([top](#))
-Command|Permission|Description
----|---|---
-ban \<u:UID\>|admin.ban.perm|Bans the specified user indefinitely (permanently) 
-ban \<u:UID\> [r:reason]|admin.ban.param.reason|Ban's the specified user with a reason
-ban \<u:UID\> [d:duration]|admin.ban.param.duration|Ban's the specified user for a duration. 
-ban \<u:UID\> [r:reason] [d:duration]|admin.ban.info.*|Ban's the specified user with a reason, for a duration
+<table>
+<tr>
+<th>Command</th>
+<th>Permission</th>
+<th>Description</th>
+</tr>
+  <tr>
+    <td>ban &lt;u:UID&gt;</td>
+    <td>admin.guild.ban.perm</td>
+    <td>Bans the specified user from the current guild indefinitely (permanently)</td>
+  </tr>
+<tr>
+    <td>ban &lt;u:UID&gt; [r:reason]</td>
+    <td>admin.guild.ban.param.reason</td>
+    <td>Ban's the specified user with a reason</td>
+  </tr>
+<tr>
+    <td>ban &lt;u:UID&gt; [d:duration]</td>
+    <td>admin.guild.ban.param.duration</td>
+    <td>Ban's the specified user for a duration.</td>
+  </tr>
+<tr>
+    <td>ban &lt;u:UID&gt; [vc:VoiceChannel]</td>
+    <td>admin.voicechannel.ban.param.voicechannel</td>
+    <td>Bans the specified user from the VoiceChannel(s) indefinitely (permanently) </td>
+  </tr>
+</table>
 
 ## In-depth command parameters
 ### Multi-action commands ([top](#))
+### Cross-guild commands ([top](#))
 ### Cross-guild commands ([top](#))

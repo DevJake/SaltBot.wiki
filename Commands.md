@@ -17,7 +17,7 @@ SaltBot aims to provide an extensive range of commands, allowing for the complet
 * [Administrator commands](#administrator-commands-top)
 
 
-### Utility commands ([top](./))
+### Utility commands ([top](#))
 Command|Permission|Description
 ---|---|---
 help|bot.help|Display generic bot information and the command `help view`
@@ -25,7 +25,7 @@ help view|bot.help.view|Display a list of commands available to the user
 help view [all]|bot.help.view.all|Display a list of all commands to the user
 help view [UID]|bot.help.view.user|View the available commands to another user. Useful for debugging
 
-### Administrator commands ([top](./))
+### Administrator commands ([top](#))
 Command|Permission|Description
 ---|---|---
 ban \<u:UID\>|admin.ban.perm|Bans the specified user indefinitely (permanently) 

@@ -8,10 +8,10 @@ SaltBot has a large range of configurations. These configs are configurable by c
 * [Dominance hierarchy](#dominance-hierarchy-top)
 * [Interaction of global and local configs with alternate configs](#interaction-of-global-and-local-configs-with-alternate-configs-top)
 
-### Global and local configs ([top](top))
+### Global and local configs ([top](#))
 A global config functions separately to a local config. Only users are capable of having global **and** local configs. A local config defines how the bot should function, in accordance to the guild the user uses the bot in, whilst a global config will effect the bot cross-guild. 
 
-### Dominance hierarchy ([top](top))
+### Dominance hierarchy ([top](#))
 
 
-### Interaction of global and local configs with alternate configs ([top](top))
+### Interaction of global and local configs with alternate configs ([top](#))

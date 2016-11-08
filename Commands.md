@@ -13,8 +13,8 @@ SaltBot aims to provide an extensive range of commands, allowing for the complet
 > * Durations are specified in a set format (`Months:Weeks:Days:Hours:Minutes:Seconds`), I.E., 2w3d represents two weeks and 3 days.
 
 ## Contents
-* [Utility commands](#utility-commands)
-* [Administrator commands](#administrator-commands)
+* [Utility commands](#utility-commands-top)
+* [Administrator commands](#administrator-commands-top)
 
 
 ### Utility commands ([top](#index))

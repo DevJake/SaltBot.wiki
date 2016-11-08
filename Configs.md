@@ -7,6 +7,7 @@ SaltBot has a large range of configurations. These configs are configurable by c
 * [Types of configuration files](#types-of-configuration-files-top)
 * [Global and local configs](#global-and-local-configs-top)
 * [Config dominance hierarchy](#config-dominance-hierarchy-top)
+* [Default configuration values](#default-configuration-values-top)
 
 ### Types of configuration files ([top](#))
 Config type|Controlling entity
@@ -35,3 +36,5 @@ The order of config hierarchy follows as;
 * User-Global
 
 Of course, the example provided is not an enforced order of hierarchy. Guild config files can be marked as submissive to user configs (both Local and Global). User configs can also be marked as submissive to their counter-part, allowing a user to decide if they'd rather use their local config or global config across a guild. System configurations **cannot** be submissive, and **always** maintain the highest place in the configuration hierarchy. 
+
+### Default configuration values ([top](#))

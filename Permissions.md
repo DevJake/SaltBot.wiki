@@ -1,1 +1,0 @@
-A list of permissions for the bot

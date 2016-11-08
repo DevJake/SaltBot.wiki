@@ -1,4 +1,4 @@
-SaltBot aims to provide an extensive range of commands, allowing for the complete management and control of any guild or user. The commands also allow for an easy interaction between configs _**(link to configs page)**_, letting the bot adapt to your guild, _and_ your users.
+SaltBot aims to provide an extensive range of commands, allowing for the complete management and control of any guild or user. The commands also allow for an easy interaction with [Configuration files](../Configs), letting the bot adapt to your guild, _and_ your users.
 
 > * Arguments encased with _`<>`_ show required parameters.
 

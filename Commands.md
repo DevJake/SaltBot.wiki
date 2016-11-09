@@ -151,4 +151,47 @@ This functions, because of how the data is inputted. By default, commands attemp
 
 As can be seen, the table shows `null` values, which aren't written in the command itself. In a command, null values are written mid-parameter as two semicolons (`;;`). At the end of the parameter, a single semicolon (`;`) can be used. This functions, because the semicolon instructs the program to search for information directly after the semicolon. If no data is specified, a null value is used instead. 
 
+---
+
+<table>
+<tbody>
+<tr>
+<td>Command</td>
+<td>Parameters</td>
+<td>Data description</td>
+<td>Required?</td>
+<td>Supports multi-action?</td>
+<td>Default value</td>
+</tr>
+<tr>
+<td rowspan="4">mute</td>
+<td><br /><br />u:UID<br /><br /></td>
+<td>The username or ID of a user</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>N/A</td>
+</tr>
+<tr>
+<td>r:Reason</td>
+<td>The reason for the mute</td>
+<td>No</td>
+<td>Yes</td>
+<td>None</td>
+</tr>
+<tr>
+<td>d:Duration</td>
+<td>The length the user is muted for</td>
+<td>No</td>
+<td>Yes</td>
+<td>Indefinite duration</td>
+</tr>
+<tr>
+<td>vc:VoiceChannel</td>
+<td>The VoiceChannel to mute the user in</td>
+<td>No</td>
+<td>Yes</td>
+<td>The VoiceChannel of the command executor. If not, the VoiceChannel of the user being muted. If not, the first VoiceChannel from the guild</td>
+</tr>
+</tbody>
+</table>
 ### Cross-guild commands ([top](#))

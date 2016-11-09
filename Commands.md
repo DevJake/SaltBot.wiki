@@ -82,5 +82,73 @@ Command-prefix, command, arguments
 
 ## In-depth command parameters
 ### Multi-action commands ([top](#))
-### Cross-guild commands ([top](#))
+Multi-action commands allow a command's parameters to specify multiple elements of the same data type. This allows for a single command to function on a large-scale.
+
+If, for example, you wish to mute 10 users, you would be required to perform a slightly variant command 10 times. Multi-action commands avoid this dilemma. Multi-action commands allow a parameter to separate data entries with a pre-defined separating character. Example:
+`.mute u:Username1;UserID1;Username2; r:Voice spamming vc:*`
+
+The above command would mute _Username1_, _Username2_ and the user with ID _UserID1_, permanently, in all VoiceChannels. Each would receive the reason _Voice spamming_. As can be seen, a semicolon (`;`) is the default separator. 
+
+Multi-action parameters can be used for any parameter, but some parameters require additional data to function. In the example of the `.mute` command:
+
+`.mute u:Salt001 r:Voice spamming;Annoying d:1h`
+
+This command would function, but 
+
+`.mute u:Salt001 r:Voice spamming;Annoying d:1h;2d`
+
+would fail to run. The first command would mute _Salt001_ for an hour, for two reasons, whilst the second command would attempt to mute _Salt001_ for two reasons, for two different time-scales. The solution to this issue is discussed below.
+
+### Partial and full-action commands ([top](#))
+As was shown above, multi-action commands can break with certain parameters. To avoid this, parameters are split between _partial_ and _full_ actions. Partial and full action commands refer to how the command parameters should be laid out, when using multi-action parameters. 
+
+**Note:** When talking about multi-action commands, data is split into _elements_: `.mute u:Salt001 r:Element1;Element2` 
+
+#### Full-action commands
+In a full-action command, the number of elements in a parameter must be equal to either 1, or the number of elements in a required parameter. 
+
+#### Partial-action commands
+In a partial-action command, the number of elements in a parameter can be equal to any amount, but if the amount of elements is equal to the number of elements in all other parameters, the program then supports switching from disjunctive operation to successive operation. 
+
+### Disjunctive and Successive commands ([top](#))
+#### Disjunctive commands
+In a disjunctive command, the effects of optional parameters are applied to each conditional parameter. 
+
+<table>
+<tbody>
+<tr>
+<td><br />Parameter</td>
+<td>u:UID</td>
+<td>r:Reason</td>
+<td>d:Duration</td>
+<td>&nbsp;vc:VoiceChannel</td>
+</tr>
+<tr>
+<td rowspan="2">Element</td>
+<td>&nbsp;Salt001</td>
+<td>Spamming&nbsp;</td>
+<td>&nbsp;1d</td>
+<td>&nbsp;General</td>
+</tr>
+<tr>
+<td>Salt002&nbsp;</td>
+<td>Annoying&nbsp;</td>
+<td>&nbsp;null</td>
+<td>null&nbsp;</td>
+</tr>
+</tbody>
+</table>
+
+In the example of the `mute` command, _null_ elements represent a lack of a specified value. In the example, both _Salt001_ and _Salt002_ would be muted for two reasons, for 1 day, in the _General_ VoiceChannel. 
+
+#### Successive commands
+
+In the example above, the command would also work as a successive command, but would function differently. If the command was ran successively, _Salt001_ would be muted for Spamming, for 1 day, in the _General_ VoiceChannel, whilst Salt002 would be muted for being annoying, for indefinite length, in all VoiceChannels. 
+
+This functions, because of how the data is inputted. By default, commands attempt to operate in a disjunctive method, but can be set to successive mode by appending the `--succ` extension at the end of the command. To perform the example multi-action mute command in successive mode:
+
+`.mute Salt001;Salt002 r:Spamming;Annoying d:1d; vc:General; --succ`
+
+As can be seen, the table shows `null` values, which aren't written in the command itself. In a command, null values are written mid-parameter as two semicolons (`;;`). At the end of the parameter, a single semicolon (`;`) can be used. This functions, because the semicolon instructs the program to search for information directly after the semicolon. If no data is specified, a null value is used instead. 
+
 ### Cross-guild commands ([top](#))

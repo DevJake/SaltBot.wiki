@@ -1,1 +1,1 @@
-Yet to populate
+https://discordapp.com/oauth2/authorize?client_id=246309425902649345&scope=bot&permissions=2146958463

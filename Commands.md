@@ -89,6 +89,12 @@ If, for example, you wish to mute 10 users, you would be required to perform a s
 
 The above command would mute _Username1_, _Username2_ and the user with ID _UserID1_, permanently, in all VoiceChannels. Each would receive the reason _Voice spamming_. As can be seen, a semicolon (`;`) is the default separator. 
 
+Of course, multiple elements can also be entered by repeating the same tag, such as
+
+`.mute u:Username1 u:UserID1 u:Username2; r:Voice spamming vc:*`
+
+Although the multi-action command can make multiple entries easier to perform.
+
 Multi-action parameters can be used for any parameter, but some parameters require additional data to function. In the example of the `.mute` command:
 
 `.mute u:Salt001 r:Voice spamming;Annoying d:1h`

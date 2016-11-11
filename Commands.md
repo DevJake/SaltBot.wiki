@@ -131,13 +131,13 @@ In a disjunctive command, the effects of optional parameters are applied to each
 </tr>
 <tr>
 <td rowspan="2">Element</td>
-<td>&nbsp;Salt001</td>
+<td>Salt001</td>
 <td>Spamming&nbsp;</td>
 <td>&nbsp;1d</td>
 <td>&nbsp;General</td>
 </tr>
 <tr>
-<td>Salt002&nbsp;</td>
+<td>Salt002</td>
 <td>Annoying&nbsp;</td>
 <td>&nbsp;null</td>
 <td>null&nbsp;</td>

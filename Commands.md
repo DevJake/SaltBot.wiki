@@ -127,20 +127,20 @@ In a disjunctive command, the effects of optional parameters are applied to each
 <td>u:UID</td>
 <td>r:Reason</td>
 <td>d:Duration</td>
-<td>&nbsp;vc:VoiceChannel</td>
+<td>vc:VoiceChannel</td>
 </tr>
 <tr>
 <td rowspan="2">Element</td>
 <td>Salt001</td>
-<td>Spamming&nbsp;</td>
-<td>&nbsp;1d</td>
-<td>&nbsp;General</td>
+<td>Spamming</td>
+<td>1d</td>
+<td>General</td>
 </tr>
 <tr>
 <td>Salt002</td>
-<td>Annoying&nbsp;</td>
-<td>&nbsp;null</td>
-<td>null&nbsp;</td>
+<td>Annoying</td>
+<td>null</td>
+<td>null</td>
 </tr>
 </tbody>
 </table>

@@ -9,9 +9,18 @@ _Alchemy_ is a small game, based around the idea of creating many different obje
 * [](#multi-action-commands-top)
 
 # General
-
+**NOTE:** 'Elements' refers to an in-game object, _not_ a chemical element. 
 ## The narrative
+### The setting
+In _Alchemy_, you are provided with 4 base elements;
+* **Earth**
+* **Water**
+* **Fire**
+* **Wind**
 
+These elements can be combined, creating new elements. By default, _Alchemy_ supports over 500 elements, however, more elements can be added, removed or edited, via commands. 
+
+### The objective
 ### Game-mechanics and systems
 ### Levelling mechanics
 
